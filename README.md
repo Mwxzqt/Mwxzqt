@@ -18,9 +18,14 @@ Passionate about transforming ideas into code, I’m a dedicated tech student wi
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=al1na&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mwxzqt&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mwxzqt&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=al1na&theme=github-dark-blue&hide_border=true&background=0d1117)](https://git.io/streak-stats)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mwxzqt&theme=tokyonight&hide_border=true" />
+</p>
 
 </div>
 
