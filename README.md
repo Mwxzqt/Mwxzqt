@@ -13,9 +13,6 @@ Passionate about transforming ideas into code, I’m a dedicated tech student wi
 
 - 🏢 Working at **ITB** in **Barcelona, CAT**
 - 🌱 Currently learning **Currently diving into the world of web development, database and coding in general!**
-- ⚡ I once built a fully functional website in a single weekend just to impress my friends!
-
-## Tech Stack 
 
 ## GitHub Stats
 
