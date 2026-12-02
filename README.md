@@ -17,9 +17,12 @@ Passionate about transforming ideas into code, I’m a dedicated tech student wi
 ## GitHub Stats
 
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mwxzqt&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mwxzqt&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</div>
 
-
-
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=mwxzqt&theme=tokyonight&hide_border=true" />
 </div>
 
 ## 🔗 Connect with me
